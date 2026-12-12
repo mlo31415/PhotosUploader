@@ -26,7 +26,7 @@ class _TestMode(base._Fixture):
 
     def setUp(self):
         super().setUp()
-        self.state_file = self.work / "PhotosUploader State.json"
+        self.state_file = self.work / "PhotosUploader state.json"
         self.app._download_and_load_uploaded_real = self.app._download_and_load_uploaded
 
     def tearDown(self):

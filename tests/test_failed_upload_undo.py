@@ -172,7 +172,7 @@ class _Fixture:
         return sorted(os.listdir(self.photos))
 
     def counter_on_disk(self):
-        state = json.loads((self.work / "PhotosUploader State.json")
+        state = json.loads((self.work / "PhotosUploader state.json")
                            .read_text(encoding="utf-8"))
         return state.get("auto_rename_counts", {}).get("es-jk")
 

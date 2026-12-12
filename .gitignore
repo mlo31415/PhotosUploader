@@ -23,7 +23,7 @@ dist/
 *.log
 
 # Runtime / per-user state
-PhotosUploader State.json
+PhotosUploader state.json
 Piwigo AlbumHierarchy.json
 Piwigo FileIndex.json
 # Their names until 2026-11

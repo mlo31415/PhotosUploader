@@ -68,7 +68,7 @@ class _Pdf(base._Fixture):
                 "name": v['output_filename'].get()}
 
     def done_on_disk(self, name="Slide Show.pdf"):
-        state = json.loads((self.work / "PhotosUploader State.json").read_text(encoding="utf-8"))
+        state = json.loads((self.work / "PhotosUploader state.json").read_text(encoding="utf-8"))
         return state.get("pdf_progress", {}).get(name, [])
 
 
@@ -173,7 +173,7 @@ class Remembering(_Pdf, unittest.TestCase):
         self.open_pdf()
         self.show(0)
         self.app._nav_next()
-        self.assertEqual(self.done_on_disk() if (self.work / "PhotosUploader State.json").exists()
+        self.assertEqual(self.done_on_disk() if (self.work / "PhotosUploader state.json").exists()
                          else [], [])
 
     def test_opening_again_leaves_out_what_is_done(self):

@@ -111,7 +111,7 @@ logger = logging.getLogger(__name__)
 # State persistence
 # ---------------------------------------------------------------------------
 def _state_file() -> Path:
-    return AlbumHierarchy.get_data_dir() / "PhotosUploader State.json"
+    return AlbumHierarchy.get_data_dir() / "PhotosUploader state.json"
 
 
 def _window_is_on_a_monitor(hwnd: int) -> bool:
